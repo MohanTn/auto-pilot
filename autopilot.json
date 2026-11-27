@@ -1,0 +1,18 @@
+{
+  // Every key can be overridden by an AUTOPILOT_* environment variable (see README).
+  "harness": "copilot",
+  "worktreeRoot": "~/.autopilot/worktrees",
+  "checkTimeoutMinutes": 15,
+  "harnesses": {
+    "copilot": {
+      "executable": "copilot",
+      "interactive": ["-i", "{prompt}"],
+      "headless": ["-p", "{prompt}", "--allow-all-tools"]
+    },
+    "pi": {
+      "executable": "pi",
+      "interactive": ["{prompt}"],
+      "headless": ["-p", "{prompt}"]
+    }
+  }
+}

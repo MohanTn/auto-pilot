@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AutoPilot.Cli/AutoPilot.Cli.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AutoPilot.Tests/AutoPilot.Tests.csproj" />
+  </Folder>
+</Solution>
